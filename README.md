@@ -1,3 +1,5 @@
+![Ask Your Documents](banner.png)
+
 # rag-docs-qa
 
 **Ask questions over your own documents and get answers with citations — a small, complete RAG pipeline in pure Python.**
